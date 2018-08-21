@@ -1,7 +1,7 @@
-git init
+* 1. # git init
 
-# git commit -m "first commit"
+* 1. # git commit -m "first commit"
 
-# git remote add origin https://github.com/rebizo/WebStudy2.git
+* 1. # git remote add origin https://github.com/rebizo/WebStudy2.git
 
-# git push -u origin master
+* 1. # git push -u origin master
